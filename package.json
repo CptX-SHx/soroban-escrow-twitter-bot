@@ -21,14 +21,14 @@
   "homepage": "https://github.com/padparadscho/soroban-escrow-twitter-bot#readme",
   "license": "MIT",
   "dependencies": {
-    "@stellar/stellar-sdk": "^17.1.0",
-    "dotenv": "^18.0.0",
-    "twitter-api-v2": "^1.29.1"
+    "@stellar/stellar-sdk": "^17.5.0",
+    "dotenv": "^18.0.10",
+    "twitter-api-v2": "^1.31.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.1",
+    "@types/node": "^26.6.12",
     "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "pnpm": {
     "overrides": {
